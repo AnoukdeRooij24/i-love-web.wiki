@@ -7,3 +7,14 @@ Ik heb vandaag een breakdown schets gemaakt van mijn visitekaartje. En ik ben be
 3. waar moet je beginnen met een nieuwe TML?
         
 Ik wil nog uitzoeken hoe ik meer CSS kan toevoegen aan mijn visitekaartje.
+
+
+
+
+links:
+
+Voor als ik me verveel:    https://flukeout.github.io/
+
+Voor symbooltjes:    https://symbl.cc/en/unicode-table/
+
+Voorbeeld codes CSS:    https://freefrontend.com/css-code-examples/
