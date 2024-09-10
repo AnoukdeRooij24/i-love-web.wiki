@@ -1,15 +1,13 @@
 ### Wat heb ik vandaag gedaan?
-Ik heb in mijn team met Kate en Stella gewerkt aan een idee voor onze squad page.
-Met Tessa, Stella en Kate hebben we een rondje campus gelopen en leuke plekjes gezocht.
+Met codepen in CSS codes gewerkt. Een grid template gemaakt.
 
 ### 3 dingen die ik geleerd heb
-1. werken met Miro
-2. samen werken in mn nieuwe team
-3. waar de leuke plekjes zijn op campus
+1. Display: grid;
+2. hoe je een grid gap maakt
+3. hoe je je grid kan aanpassen aan de breedte van de beeldscherm
 
 ### 2 dingen die ik interessant vind
-1. ik vind het vorm geven en bedenken van een website layout intresant
-2. leuk om de gebouwen een keer gezien te hebben
+1. Grid maken
+2. Uitzoeken waar het mis gaat 
 
 ### 1 ding waar ik nog een vraag over heb
-Waarom werken we in Miro?
