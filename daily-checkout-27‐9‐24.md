@@ -5,4 +5,5 @@ Ik heb gekeken of ik met mijn eigen feedback al aan de gang kan.
 
 ### Bewijsmateriaal
 https://github.com/KyanTG/the-client-website/issues/1
+
 https://github.com/dvdalfsen/the-client-website/issues/1
