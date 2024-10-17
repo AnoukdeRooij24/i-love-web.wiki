@@ -6,7 +6,7 @@ Ik heb de polypane brouwser gedownload, ik heb een beetje getest hoe het werkt e
 ### Drie dingen die ik geleerd heb:
 1. Wat de verschillende alt functies zijn. 
 2. Hoe je met Polypane kan zien wat bijv. je tab volgorde is.
-3. Als je een <label></label> gebruikt om bijvoorbeeld bij een checkbox te zorgen dat je op de gehele naam kan klikken en niet alleen op het vakje.
+3. Als je een `<label>` gebruikt om bijvoorbeeld bij een checkbox te zorgen dat je op de gehele naam kan klikken en niet alleen op het vakje.
 
 ### De 6 onderwerpen uit de All Human - Accessible Website opdracht:
 1. _links_, je kan beinvloeden wat mensen automatisch kunnen doen met een link door de `download` of de `target="_blank"` toe te voegen in je link
