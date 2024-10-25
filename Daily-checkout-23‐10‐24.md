@@ -8,4 +8,5 @@ twee verbeteringen in mn read me ten opzichte van vorige keer:
 2. 
 
 1 ding die ik anders ga aanpakken deze sprintreview:
+
 specifieker feedback vragen
