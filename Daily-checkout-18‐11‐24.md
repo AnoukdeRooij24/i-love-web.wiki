@@ -6,7 +6,7 @@ Ik heb samen met Kate de websites van [de correspondent](https://decorrespondent
 Ik heb zelf een font ontworpen en die toegepast op mijn i love web website. 
 Er was een proefstudente die ik de hele dag ook een beetje heb meegenomen in wat ik heb gedaan.
 
-### Drie dingen die ik vandaag heb geleerd
+### Vier dingen die ik vandaag heb geleerd
 1. Hoe je je eigen font maakt
 2. Hoe je je eigen font in de website kan coderen
 3. Dat je altijd een fallback moet hebben op je lettertype, ookal is het een lettertype die altijd ondersteund word. Altijd san-serif of serif erachter zetten
