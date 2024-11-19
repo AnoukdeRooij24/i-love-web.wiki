@@ -10,4 +10,4 @@ Er was een proefstudente die ik de hele dag ook een beetje heb meegenomen in wat
 1. Hoe je je eigen font maakt
 2. Hoe je je eigen font in de website kan coderen
 3. Dat je altijd een fallback moet hebben op je lettertype, ookal is het een lettertype die altijd ondersteund word. Altijd san-serif of serif erachter zetten
-4. het verschil tussen san-serif en serif. san serif heeft geen dingetjes aan het einde van de letter
+4. Het verschil tussen san-serif en serif. san serif heeft geen dingetjes aan het einde van de letter
