@@ -8,3 +8,5 @@ Mijn vraag aan Dion was dat mijn gradient niet werkte en hoe we dit konden oplos
 * de div van het gradient niet meer om de H1 en nav laten staan maar er een losse div van gemaakt
 * position: absolute gegeven aan gradient en position: relative gegeven aan de header
 * z-index: 1 gegeven aan de H1 en nav die onder de gradient stonden
+
+Ik heb er samen met wat ander [feedback van Dion](https://github.com/AnoukdeRooij24/look-and-feel-corporate-identity/issues/17) een issue van gemaakt.
