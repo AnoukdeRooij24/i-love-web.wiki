@@ -84,7 +84,6 @@ Door een groene achtergrond te gebruiken, kan ik zowel wit als zwarte letters ge
 _2. Lettergrootte_ <br>
 Zorg ervoor dat de letters niet te klein zijn, maar ook niet te groot. Als de letters te klein zijn kunnen de mensen met wat minder goed leesvermogen het niet meer lezen. Als de letters te groot zijn is het juist weer lastig om te zien welke letters samen een woord vormen en waar het volgende woord begind.
 
-## In mijn eigen code
-
+**In mijn eigen code:** <br>
 Ik ga er beter op letten dat ik alles laat inspringen en genoeg adem ruimte geef. Als ik lekker aan het typen ben wil ik nog wel is vergeten om met tabs te werken. 
 Ik ga er ook goed op letten dat ik niet teveel ruimte tussen de kopjes code gebruik, dat kreeg ik ook als tip tijdens de feedback ronde.
