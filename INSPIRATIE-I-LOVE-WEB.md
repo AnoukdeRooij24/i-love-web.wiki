@@ -2,3 +2,6 @@
 * Per blok een inklap menu maken om het wat overzichtelijker te houden.
 
 - https://nerdy.dev/6-css-snippets-every-front-end-developer-should-know-in-2025
+
+website ter inspiratie:
+https://dribbble.com/
