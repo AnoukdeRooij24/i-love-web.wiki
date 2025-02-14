@@ -23,7 +23,7 @@ https://github.com/misspastelwitch/connect-your-tribe-profile-card/issues/1#issu
 ***
 
 ## Daily checkout, maandag 10-2-25
-## Wat heb ik vandaag gedaan?
+### Wat heb ik vandaag gedaan?
 We zijn indedeeld in groepjes, ik zit met Süleyman en Senne. We hebben schetsen gemaakt voor het ontwerp van de squadpage. <br>
 ![image](https://github.com/user-attachments/assets/a6152b3a-387d-432f-bd17-a235f1ddb655)
 ![image](https://github.com/user-attachments/assets/3dc3fc07-54ef-4705-97ab-76574ff73667)
@@ -31,3 +31,24 @@ We zijn indedeeld in groepjes, ik zit met Süleyman en Senne. We hebben schetsen
 
 Ik ben van 1 tot half 5 nog lekker bezig geweest met mijn I Love Web, ik heb een heel to do lijstje af kunnen maken waar niet eens alles op stond wat ik heb gedaan vandaag. <br>
 ![image](https://github.com/user-attachments/assets/f9cf90a1-0b0d-48af-83ce-8d6b033b9976)
+***
+
+## Daily checkout, woensdag 12-2-25
+### Wat heb ik vandaag gedaan?
+Ik ben bezig geweest met het uitzoeken hoe het filteren werkt. Ik ben ook met de css aan de slag gegaan. Ik kreeg heel veel niet werkende dingen die wel zouden moeten werken naar mijn hoofd gesmeten. Daardoor ben ik alleen maar bezig geweest met dingen fixen en heb ik niet heel veel progress kunnen maken. 
+In de middag had ik mijn End term assesment gehad bij Krijn en Charley. Het was een fijn gesprek en ik heb hem ruim gehaald met 22 punten.
+***
+
+## Daily checkout, vrijdag 14-2-25
+### Wat heb ik vandaag gedaan?
+Ik heb samen met (vooral) Luuk en Senne en Süleyman een code en design review gedaan op Kate, Kerem, Miel en Recep. 
+Alle ingeschoten issues:
+* kate - https://github.com/Kitkatisvibing/connect-your-tribe-squad-page/issues/2
+* miel - https://github.com/miel775/chill-guy/issues/7
+* miel - https://github.com/miel775/chill-guy/issues/6
+* miel - https://github.com/miel775/chill-guy/issues/5
+* kerem - https://github.com/Keremttc/connect-your-tribe-squad-page/issues/1#issuecomment-2658844995
+* kerem - https://github.com/Keremttc/connect-your-tribe-squad-page/issues/2#issuecomment-2658864770
+* Recep - https://github.com/Recss68/connect-your-tribe-squad-page/issues/4#issuecomment-2658763032
+* recep - https://github.com/Recss68/connect-your-tribe-squad-page/issues/4#issuecomment-2658770528
+* recep - https://github.com/Recss68/connect-your-tribe-squad-page/issues/5#issuecomment-2658777848
