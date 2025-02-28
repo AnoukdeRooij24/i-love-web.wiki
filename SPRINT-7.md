@@ -95,3 +95,5 @@ We hebben vandaag de retrospect gedaan van sprint 7. We hebben metaforen geteken
 23.Ik begrijp het verschil tussenclient-side JavaScript en server-side JavaScript en wanneer ik welke het handigst in kan zetten 😅 <br>
 24.Ik kan formulierdata die is ge-POST opslaan ineen variabele op de server en gebruiken bij het renderen van een pagina 🫣<br>
 25.Ik kan formulierdata die is ge-POST door middel van een POST of PATCHHTTP request opslaan in de REST API🫣  <br>
+
+Totaal: 21 punten
