@@ -52,3 +52,46 @@ Alle ingeschoten issues:
 * Recep - https://github.com/Recss68/connect-your-tribe-squad-page/issues/4#issuecomment-2658763032
 * recep - https://github.com/Recss68/connect-your-tribe-squad-page/issues/4#issuecomment-2658770528
 * recep - https://github.com/Recss68/connect-your-tribe-squad-page/issues/5#issuecomment-2658777848
+
+## Daily checkout, vrijdag 28-2-25
+### Wat heb ik vandaag gedaan?
+We hebben vandaag de retrospect gedaan van sprint 7. We hebben metaforen getekend over hoe onze samenwerking ging. We waren allemaal heel tevreden over hoe het verlopen was. We kwamen erachter dat iedereen inmiddels een beetje weet waar zijn of haar sterke en minder sterke kanten liggen en iedereen heeft aan de hand daarvan zijn of haar eigen steentje bijgedragen.
+
+### Vragenlijst / zelf test uit de retrospect sprint 7:
+
+**Legenda**: <br>
+🫣 0 punten - Ik ben hier nog niet aan toegekomen <br>
+😅 1 punt - Ik heb hiermee geëxperimenteerd, maar ik weet nog niet goed wat dit is <br>
+🤓 2 punten - Ik begrijp dit, maar kan dit nog niet (helemaal) zelfstandig toepassen <br>
+🍗 3 punten - I got this!!! <br>
+
+**Vragen**: <br>
+1.Ik kan uitleggen wat NodeJS is en waarvoor het gebruikt wordt 😅 <br>
+2.Ik weet wat het doel van package.json is en heb hier aanpassingen ingemaakt 🤓 <br>
+3.Ik heb met npm packages geïnstalleerd en gebruikt in het bestandserver.js 😅 <br>
+4.Ik kan met commando’s in de terminal een NodeJSproject stoppen en starten 🤓 <br>
+5.Ik weet waarom ik mijn NodeJSproject regelmatig moet herstarten en kan dit uitleggen 🤓 <br>
+6.Ik heb een strategie voor debuggen inNodeJS 🫣 <br>
+ <br>
+7.Ik kan uitleggen wat Express.js doet en waarom het nodig is om met NodeJS een website te bouwen 🫣 <br>
+8.Ik weet wat routes zijn en kan zelf een nieuweroute aanmaken 🤓 <br>
+9.Ik weet wat request en response argumenten zijn in een functie voor het laden van data 😅  <br>
+10.Ik heb gebruik gemaakt van een request parameter om specifieke data te laden 😅<br>
+ <br>
+11.Ik kan uitleggen wat Liquid doet en waarom het nodig is om met Express.js een website te maken 😅<br>
+12.Ik weet hoe ik data naar Liquid verstuur om dit te gebruiken bij het renderen van een pagina 😅<br>
+13.Ik weet hoe ik Liquid filters toe kan passen en waar ik kan vinden hoe die werken 😅 <br>
+14.Ik heb een nieuwe route gemaakt en nieuwe data meegegeven aan een Liquid view 🤓 <br>
+15.Ik weet waar een foreach loop voor gebruikt wordt en pas het toe in een Liquid view om HTML te renderen 🫣 <br>
+16.Ik kan in Liquid een controle maken waarmee de avatar niet getoond wordt als deze niet in whois.fdnd.nl is ingevuld 🫣 <br>
+17.Ik heb een strategie voor debuggen in Liquid 🫣 <br>
+ <br>
+18.Ik kan data fetchen uit een REST API 😅 <br>
+19.Ik snap het verschil tussen HTTP requests van de methodes GET en POST 😅 <br>
+20.Ik kan data uit een REST API filteren of sorteren 🫣 <br>
+21.Ik snap wat het asynckeyword doet in JavaScript code 🫣 <br>
+22.Ik weet wat het doel is van een try/catch block en kan het gebruiken bij het parsen van JSON 🫣 <br>
+ <br>
+23.Ik begrijp het verschil tussenclient-side JavaScript en server-side JavaScript en wanneer ik welke het handigst in kan zetten 😅 <br>
+24.Ik kan formulierdata die is ge-POST opslaan ineen variabele op de server en gebruiken bij het renderen van een pagina 🫣<br>
+25.Ik kan formulierdata die is ge-POST door middel van een POST of PATCHHTTP request opslaan in de REST API🫣  <br>
