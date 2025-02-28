@@ -52,6 +52,16 @@ Alle ingeschoten issues:
 * Recep - https://github.com/Recss68/connect-your-tribe-squad-page/issues/4#issuecomment-2658763032
 * recep - https://github.com/Recss68/connect-your-tribe-squad-page/issues/4#issuecomment-2658770528
 * recep - https://github.com/Recss68/connect-your-tribe-squad-page/issues/5#issuecomment-2658777848
+***
+
+## Daily checkout, woensdag 16-2-25
+### Wat heb ik vandaag gedaan?
+Vandaag hebben we de wrap-up gedaan. Ik heb met luuk een stand up gedaan over wat er nog moet gebeuren en waar we elkaar kunnen helpen. Aan de hand van die snelle stand up hebben we een lijst gemaak van wat er nog gedaan moet worden. Hieruit hebben we een planning gemaakt per persoon. We hebben bedacht dat iedereen gaat doen waar hij/zij het beste in is. Ik ben nog even aan de slag gegaan met [figma](https://www.figma.com/design/vdaFAT7pwMwU73tuKymwXh/Rad-squadpage?node-id=2322-2&t=iDly2jF2BEA2kSrH-1) om een mobile ontwerp van ons huidige desktop ontwerp te maken. Daarna heb ik issues aangemaakt voor mij en de rest van de groep zodat we die in het project board kunnen zetten. 
+![squadpage-planning](https://github.com/user-attachments/assets/3fa90479-9406-45d1-b074-30783c80e548)
+![squadpage-drama-mobile](https://github.com/user-attachments/assets/8b667a5d-6786-43df-9893-d8e3c07c621b)
+![squadpage-home-mobile](https://github.com/user-attachments/assets/7fb6d6bb-ac84-4cf3-b5bf-8c8decb11d83)
+![squadpage-muziek-mobile](https://github.com/user-attachments/assets/a76a8b1e-2fbb-4409-9b5c-15562675e664)
+***
 
 ## Daily checkout, vrijdag 28-2-25
 ### Wat heb ik vandaag gedaan?
@@ -96,4 +106,13 @@ We hebben vandaag de retrospect gedaan van sprint 7. We hebben metaforen geteken
 24.Ik kan formulierdata die is ge-POST opslaan ineen variabele op de server en gebruiken bij het renderen van een pagina 🫣<br>
 25.Ik kan formulierdata die is ge-POST door middel van een POST of PATCHHTTP request opslaan in de REST API🫣  <br>
 
-Totaal: 21 punten
+Totaal: 21 punten 
+<br>
+![squadpage-visualisatie-rangschikking](https://github.com/user-attachments/assets/9ef28c9c-8882-41f5-aceb-324908a6e7ab)
+![squadpage-visualiseren-donts](https://github.com/user-attachments/assets/0eb8af27-a67b-4c64-bfa0-44b562be9ef3)
+![squadpage-visualiseren-dos](https://github.com/user-attachments/assets/6a4241af-50e6-441f-a328-e7a3f104e0de)
+![squadpage-piek-dal](https://github.com/user-attachments/assets/3e1201a3-b10f-4249-80c6-a74deafbdc66)
+![squadpage-samenwerken-metefoor](https://github.com/user-attachments/assets/86551749-eafa-4bd5-95a7-26a59d0cce62)
+![squadpage-samenwerken-metafoor-samen](https://github.com/user-attachments/assets/596f0f79-a6af-43fc-b15c-4ad04bae8f04)
+
+
