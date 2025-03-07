@@ -2,7 +2,19 @@
 ### Wat heb ik vandaag gedaan?
 We hebben vandaag een nieuwe opdrachtgever gekozen. Ik ben voor Oncollaboration gegaan. Ik heb met 4 meiden uit squad G de [briefing](https://github.com/AnoukdeRooij24/server-side-rendering-server-side-website/issues/1#issue-2890509258) en [debriefing](https://github.com/AnoukdeRooij24/server-side-rendering-server-side-website/issues/1#issuecomment-2694295831) gedaan. Daarna hebben we ook gelijk de [interface inventory](https://github.com/AnoukdeRooij24/server-side-rendering-server-side-website/issues/3#issuecomment-2700995306) gemaakt. En ben ik vast begonnen met wat schetsen maken voor de [desktop](https://github.com/AnoukdeRooij24/server-side-rendering-server-side-website/issues/2#issuecomment-2700981599) versie.
 
+### Bewijsmateriaal:
+![Image (17)](https://github.com/user-attachments/assets/16be0f82-4d05-4469-a054-76b674fe747a)
+
+
 ***
 ## Daily checkout, woensdag 5-3-25
 ### Wat heb ik vandaag gedaan?
 Ik ben verder gegaan met schetsen vandaag. Ik heb een wireflow [getekend](https://github.com/AnoukdeRooij24/server-side-rendering-server-side-website/issues/2#issuecomment-2700970460) en in [figma](https://github.com/AnoukdeRooij24/server-side-rendering-server-side-website/issues/2#issuecomment-2700980490) gemaakt en de schetsen van [mobiel](https://github.com/AnoukdeRooij24/server-side-rendering-server-side-website/issues/2#issuecomment-2700981154) gemaakt met de nodige informatie erbij. Daarnaast ben ik ook begonnen in de code vandaag, ik heb mijn terminal in vs code gefixt, dus die doet het eindelijk! (Het probleem kwam omdat mijn FDND mapje, waar alle repo's in staan, blijkbaar in mijn OneDrive was opgeslagen. Daardoor deed om de een of andere reden de terminal het dus niet.) 
+
+### Bewijsmateriaal:
+![Image (16)](https://github.com/user-attachments/assets/03dbebff-cbe2-41eb-8c13-b82668208568)
+![Image (15)](https://github.com/user-attachments/assets/d4bfc9a2-862f-4f66-a441-2af9bb0f588c)
+![Image (14)](https://github.com/user-attachments/assets/3c13f6ec-1f37-47ef-9844-4f8d25fb2826)
+![Image (13)](https://github.com/user-attachments/assets/d9cf1580-4675-41fc-af5d-adb794f8a157)
+![Image (12)](https://github.com/user-attachments/assets/1962cb60-1586-472f-bd0a-67e9d02a6c31)
+
