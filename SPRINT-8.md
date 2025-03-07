@@ -18,3 +18,8 @@ Ik ben verder gegaan met schetsen vandaag. Ik heb een wireflow [getekend](https:
 ![Image (13)](https://github.com/user-attachments/assets/d9cf1580-4675-41fc-af5d-adb794f8a157)
 ![Image (12)](https://github.com/user-attachments/assets/1962cb60-1586-472f-bd0a-67e9d02a6c31)
 
+***
+## Daily checkout, vrijdag 7-3-2025
+### Wat heb ik vandaag gedaan?
+Ik heb met mensen die even ver zijn als ik een code/design review gedaan bij elkaar. Ik heb bij Julia een [issue over haar design](https://github.com/julia-stevens/server-side-rendering-server-side-website/issues/3#issuecomment-2706100037) gemaakt.
+En bij Sebastiaan over [zijn code](https://github.com/Sebastiaan-hva/server-side-rendering-server-side-website/issues/7)
