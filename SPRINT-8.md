@@ -22,4 +22,4 @@ Ik ben verder gegaan met schetsen vandaag. Ik heb een wireflow [getekend](https:
 ## Daily checkout, vrijdag 7-3-2025
 ### Wat heb ik vandaag gedaan?
 Ik heb met mensen die even ver zijn als ik een code/design review gedaan bij elkaar. Ik heb bij Julia een [issue over haar design](https://github.com/julia-stevens/server-side-rendering-server-side-website/issues/3#issuecomment-2706100037) gemaakt.
-En bij Sebastiaan over [zijn code](https://github.com/Sebastiaan-hva/server-side-rendering-server-side-website/issues/7)
+En bij Sebastiaan over [zijn code](https://github.com/Sebastiaan-hva/server-side-rendering-server-side-website/issues/7). Daarna heb ik gelijk een issue die ik had [gekregen opgelost](https://github.com/AnoukdeRooij24/server-side-rendering-server-side-website/issues/5). In de middag ben ik naar de I love web van Cassie over Gsap gegaan.
