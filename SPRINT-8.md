@@ -58,4 +58,8 @@ Dan krijg je: 'Take your protein pills and put my helmet on'
 `{% for member in group %}` <br>
   `{{ member }}`<br>
 `{% endfor %}`<br>
-Als je dit zo neer zet dan kan je ipv een komma, de namen onder elkaar zetten. Op de plek van split welk teken je wilt veranderen. 
+Als je dit zo neer zet dan kan je ipv een komma, de namen onder elkaar zetten. Op de plek van split welk teken je wilt veranderen. Dan is je resultaat: <br>
+Anouk <br>
+Daniëlle <br>
+Marisya <br>
+Carmen <br>
