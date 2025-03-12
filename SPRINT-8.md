@@ -29,10 +29,33 @@ En bij Sebastiaan over [zijn code](https://github.com/Sebastiaan-hva/server-side
 
 ***
 ## Daily checkout, woensdag 12-3-2025
-### Workshop Data filteren en template filters: 
+### Workshop Data filteren: 
 - Experiment 1: Ik wil alle studenten gesorteerd op name: `'https://fdnd.directus.app/items/person?fields=name'`
 - Experiment 2: Ik wil alle names van studenten die een name hebben die begint met de letter D: `'https://fdnd.directus.app/items/person?fields=name&filter[name][_start_with]=D`
 - Experiment 3: Ik wil alle names van studenten die een name hebben die begint met de letter D of K: `'https://fdnd.directus.app/items/person?fields=name&filter[_or][0][name][_start_with]=D&filter[_or][1][name][_start_with]=K`
 - Experiment 4: Ik wil alle names en birthdates van studenten die een birthdate hebben ingevuld: `'https://fdnd.directus.app/items/person/?fields=name ... '`
 - Experiment 5: Ik wil alle names en birthdates van studenten met een birthdate in 2002: 
 - Experiment 6: Haal een lijst van alle unieke fav_tag op, en laat zien hoeveel mensen die tag hebben: 
+
+### Template filters:
+- **Experiment Capitalize:** <br>
+Het maakt niet uit wat je typt aan blokletters / kleine letters, als je `{{ "title" | capitalize }}` neerzet wordt de eerste letter altijd een hoofdletter. Dit kan in alle tekst elemeten, bijv. `h1`, `h2` & `p` etc.
+
+- **Experiment Join:** <br>
+Zorgt ervoor dat bijvoorbeeld alle komma's in de gegeven zin worden vervangen door het woordje "en". Als je het zo neerzet: <br>
+`{% assign group = "Anouk, Daniëlle, Marisya, Carmen" | split: ", " %}` `{{ group | join: " en " }}` zorg je dat je met `split` aangeeft welk teken veranderd gaat worden en met `join` wat ervoor in de plaats gaat komen. Dan is je resultaat: 'Anouk en Daniëlle en Marisya en Carmen'
+
+- **Experiment Plus:** <br>
+Hiermee tel je een nummer bij een nummer op. Als je `{{ 4 | plus: 2 }}` neerzet, dan is je resultaat '6'.
+
+- **Experiment Replace:** <br>
+Hiermee kan je een bepaald gedeelte van je zin veranderen naar iets anders. Bij `| replace` zet je voor de komma wat je wilt laten veranderen en achter de komma wat er voor in de plaats moet komen. <br>
+`{{ "Take my protein pills and put my helmet on" | replace: "my", "your" }}` <br>
+Dan krijg je: 'Take your protein pills and put my helmet on' 
+
+- **Experiment Split:** <br>
+`{% assign group = "Anouk, Daniëlle, Marisya, Carmen" | split: ", " %}` <br> 
+`{% for member in group %}` <br>
+  `{{ member }}`<br>
+`{% endfor %}`<br>
+Als je dit zo neer zet dan kan je ipv een komma, de namen onder elkaar zetten. Op de plek van split welk teken je wilt veranderen. 
