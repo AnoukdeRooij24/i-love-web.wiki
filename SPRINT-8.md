@@ -23,3 +23,16 @@ Ik ben verder gegaan met schetsen vandaag. Ik heb een wireflow [getekend](https:
 ### Wat heb ik vandaag gedaan?
 Ik heb met mensen die even ver zijn als ik een code/design review gedaan bij elkaar. Ik heb bij Julia een [issue over haar design](https://github.com/julia-stevens/server-side-rendering-server-side-website/issues/3#issuecomment-2706100037) gemaakt.
 En bij Sebastiaan over [zijn code](https://github.com/Sebastiaan-hva/server-side-rendering-server-side-website/issues/7). Daarna heb ik gelijk een issue die ik had [gekregen opgelost](https://github.com/AnoukdeRooij24/server-side-rendering-server-side-website/issues/5). In de middag ben ik naar de I love web van Cassie over Gsap gegaan.
+
+***
+## Daily checkout, maandag 10-3-2025
+
+***
+## Daily checkout, woensdag 12-3-2025
+### Workshop Data filteren en template filters: 
+- Experiment 1: Ik wil alle studenten gesorteerd op name: `'https://fdnd.directus.app/items/person?fields=name'`
+- Experiment 2: Ik wil alle names van studenten die een name hebben die begint met de letter D: `'https://fdnd.directus.app/items/person?fields=name&filter[name][_start_with]=D`
+- Experiment 3: Ik wil alle names van studenten die een name hebben die begint met de letter D of K: `'https://fdnd.directus.app/items/person?fields=name&filter[_or][0][name][_start_with]=D&filter[_or][1][name][_start_with]=K`
+- Experiment 4: Ik wil alle names en birthdates van studenten die een birthdate hebben ingevuld: `'https://fdnd.directus.app/items/person/?fields=name ... '`
+- Experiment 5: Ik wil alle names en birthdates van studenten met een birthdate in 2002: 
+- Experiment 6: Haal een lijst van alle unieke fav_tag op, en laat zien hoeveel mensen die tag hebben: 
