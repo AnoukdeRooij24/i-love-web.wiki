@@ -27,6 +27,7 @@ En bij Sebastiaan over [zijn code](https://github.com/Sebastiaan-hva/server-side
 ***
 ## Daily checkout, maandag 10-3-2025
 
+
 ***
 ## Daily checkout, woensdag 12-3-2025
 ### Workshop Data filteren: 
@@ -63,3 +64,8 @@ Anouk <br>
 Daniëlle <br>
 Marisya <br>
 Carmen <br>
+
+***
+## Daily checkout, vrijdag 14-3-25
+### Wat heb ik vandaag gedaan?
+Vandaag hebben we de retrospect gehad van sprint 8. En hebben we met de klas besproken wat er wel en niet goed gaat in de werkruimte en hebben we ideeen bedacht om dit beter te laten gaan.  
