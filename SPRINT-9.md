@@ -12,3 +12,6 @@ Ik heb vandaag onderdelen van de vorige sprint overgezet naar dit project. Ik ha
 ***
 ## Daily checkout, vrijdag 21-3-25
 ### Wat heb ik vandaag gedaan?
+
+## Daily checkout, dinsdag 25-3-25
+https://www.joshwcomeau.com/about-josh/ - blog volgen over css en grid.
