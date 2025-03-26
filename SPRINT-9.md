@@ -13,5 +13,16 @@ Ik heb vandaag onderdelen van de vorige sprint overgezet naar dit project. Ik ha
 ## Daily checkout, vrijdag 21-3-25
 ### Wat heb ik vandaag gedaan?
 
+***
+## Daily checkout, maandag 24-3-25
+### Wat heb ik gedaan vandaag?
+We zijn met de deeltaak progressive enhancement begonnen. Ik heb ervoor gekozen om de Faq, ratings en mobile menu te gaan maken. Ik ben begonnen met schetsen, daarna heb ik daarvan breakdowns gemaakt en ben ik ze in html en css gaan maken.
+
+***
 ## Daily checkout, dinsdag 25-3-25
-https://www.joshwcomeau.com/about-josh/ - blog volgen over css en grid.
+Tip van Sanne: [blog volgen over css en grid.](https://www.joshwcomeau.com/about-josh/)
+Met codepen aan de css challenges gewerkt! 
+
+***
+## Daily checkout, woensdag 26-3-25
+### Wat heb ik gedaan vandaag?
