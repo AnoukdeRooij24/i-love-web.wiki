@@ -26,3 +26,9 @@ Met codepen aan de css challenges gewerkt!
 ***
 ## Daily checkout, woensdag 26-3-25
 ### Wat heb ik gedaan vandaag?
+Ik heb vandaag even overlegt met wat klasgenoten over de deeltaak, we hebben elkaar even geholpen waar we konden. Vrijdag ga ik het met een docent bespreken. Verder ben ik doorgegaan aan de leertaak. Ik heb mijn oncollaboration website in verschillende browsers bekeken en gezien dat google en edge het mooi laten zien, maar in fire fox staan de atricles en searchbar aan de linkerkant ipv in het midden van het scherm. Daar ga ik dus nog even een oplossing voor verzinnen. 
+
+### Tips uit de workshop:
+- browser stack, om oude versies van browsers te kunnen testen
+- [Lynx](https://lynx.browser.org/), een browser die alleen HTML laat zien
+- [Can I Use...](https://caniuse.com/), om te kunnen checken welke browsers en welke versies daarvan bepaalde functies ondersteunen
