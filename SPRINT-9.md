@@ -38,6 +38,6 @@ Ik heb vandaag even overlegt met wat klasgenoten over de deeltaak, we hebben elk
 ### Wat heb ik gedaan vandaag?
 Mensen gereviewd:
 1. Suleyman - https://github.com/SuleymanHG/the-web-is-for-everyone-interactive-functionality/issues/37
-2. Kim
+2. Kim - https://github.com/kimnikitaschijf/the-web-is-for-everyone-interactive-functionality/issues/15
 3. Iris
 4. Sebastiaan
