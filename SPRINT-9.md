@@ -37,7 +37,7 @@ Ik heb vandaag even overlegt met wat klasgenoten over de deeltaak, we hebben elk
 ## Daily checkout, woensdag 26-3-25
 ### Wat heb ik gedaan vandaag?
 Mensen gereviewd:
-1. Suleyman
+1. Suleyman - https://github.com/SuleymanHG/the-web-is-for-everyone-interactive-functionality/issues/37
 2. Kim
 3. Iris
 4. Sebastiaan
