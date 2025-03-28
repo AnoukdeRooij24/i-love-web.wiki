@@ -32,3 +32,12 @@ Ik heb vandaag even overlegt met wat klasgenoten over de deeltaak, we hebben elk
 - browser stack, om oude versies van browsers te kunnen testen
 - [Lynx](https://lynx.browser.org/), een browser die alleen HTML laat zien
 - [Can I Use...](https://caniuse.com/), om te kunnen checken welke browsers en welke versies daarvan bepaalde functies ondersteunen
+
+***
+## Daily checkout, woensdag 26-3-25
+### Wat heb ik gedaan vandaag?
+Mensen gereviewd:
+1. Suleyman
+2. Kim
+3. Iris
+4. Sebastiaan
