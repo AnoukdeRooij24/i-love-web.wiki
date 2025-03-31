@@ -41,3 +41,9 @@ Mensen gereviewd:
 2. Kim - https://github.com/kimnikitaschijf/the-web-is-for-everyone-interactive-functionality/issues/15
 3. Iris
 4. Sebastiaan
+
+***
+## Daily checkout, maandag 31-3-25
+### Wat heb ik gedaan vandaag?
+
+[Blog](https://lagunab.com/magazine/essay-there-is-no-nice-web-yet-by-bri-griffin) die justus had gestuurd gelezen.
