@@ -39,8 +39,8 @@ Ik heb vandaag even overlegt met wat klasgenoten over de deeltaak, we hebben elk
 Mensen gereviewd:
 1. Suleyman - https://github.com/SuleymanHG/the-web-is-for-everyone-interactive-functionality/issues/37
 2. Kim - https://github.com/kimnikitaschijf/the-web-is-for-everyone-interactive-functionality/issues/15
-3. Iris
-4. Sebastiaan
+3. Iris - https://github.com/irisvw/the-web-is-for-everyone-interactive-functionality/issues/10
+4. Sebastiaan -  https://github.com/Sebastiaan-hva/the-web-is-for-everyone-interactive-functionality/issues/12
 
 ***
 ## Daily checkout, maandag 31-3-25
